@@ -1,4 +1,4 @@
-# Personal Notion Manger
+# Personal Notion Manager
 
 ## Goal of this project
 

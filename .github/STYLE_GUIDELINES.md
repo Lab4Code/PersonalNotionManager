@@ -1,6 +1,6 @@
-# Coding Style Guidelines for [Project Name]
+# Coding Style Guidelines for Personal Notion Manager
 
-These coding style guidelines are designed to ensure consistency, readability, and maintainability in the [Project Name] codebase. Contributors are encouraged to follow these guidelines when writing code for the project.
+These coding style guidelines are designed to ensure consistency, readability, and maintainability in the Personal Notion Manager codebase. Contributors are encouraged to follow these guidelines when writing code for the project.
 
 ## Table of Contents
 
